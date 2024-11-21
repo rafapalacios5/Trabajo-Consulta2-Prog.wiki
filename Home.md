@@ -29,12 +29,15 @@ Se recomienda analizar lo siguiente:
 1. El tipo de dato que devolverá la función integración.
 2. ¿Cuáles son los parámetros que recibe la función?.
 
+![Captura de Pantalla 2024-11-21 a la(s) 16 57 14](https://github.com/user-attachments/assets/ec9f54e9-ea5c-4869-85b8-aa75d3e449e5)
+
 ***
 
 ### 2. Aproxima el valor de las siguientes integrales definidas usando la función integracion creada en el paso 1
 
 ![Captura de Pantalla 2024-11-19 a la(s) 16 28 46](https://github.com/user-attachments/assets/20bea6eb-cebf-43a1-ae03-5eae4a9b17cf)
 
+![Captura de Pantalla 2024-11-21 a la(s) 17 02 02](https://github.com/user-attachments/assets/531b7b81-b68c-4175-8875-0eeba6c3699d)
 
 ![Captura de Pantalla 2024-11-19 a la(s) 16 30 55](https://github.com/user-attachments/assets/d6ea46f5-b6a0-42d3-bb3c-5987245be1de)
 
@@ -53,9 +56,7 @@ Se recomienda analizar lo siguiente:
 
 ![Captura de Pantalla 2024-11-19 a la(s) 16 33 03](https://github.com/user-attachments/assets/2cd71c34-5398-4929-be5c-99ca3e09fcfd)
 
-
 ***
-
 ### 3. Calcula el error que se presenta en cada aproximación. El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:
 
 |valorEsperado-valorObtenido|
