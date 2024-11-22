@@ -27,7 +27,12 @@ En donde:
 
 Se recomienda analizar lo siguiente:
 1. El tipo de dato que devolverá la función integración.
+
+La funcion devuelve un real
+
 2. ¿Cuáles son los parámetros que recibe la función?.
+
+Recibe una funcion y dos reales 
 
 ![Captura de Pantalla 2024-11-21 a la(s) 16 57 14](https://github.com/user-attachments/assets/ec9f54e9-ea5c-4869-85b8-aa75d3e449e5)
 
