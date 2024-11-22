@@ -62,3 +62,7 @@ Se recomienda analizar lo siguiente:
 |valorEsperado-valorObtenido|
 
 Para calcular el error, elaborar una función que haga el cálculo respectivo.
+
+![Captura de Pantalla 2024-11-21 a la(s) 21 47 24](https://github.com/user-attachments/assets/562f6ff2-23f7-47be-b199-430030d22b7e)
+
+- Cálculo obtenido en cada integral 
