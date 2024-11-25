@@ -51,45 +51,59 @@ def integracion (funcion: Double => Double, a: Double, b: Double): Double = {
 
 ```scala
 val resultado: Double = integracion((x: Double) => -Math.pow(x, 2) + 8*x - 12, 3, 5)
+``` 
+```scala 
+val resultado: Double = 7.333333333333333 
 ```
-![Captura de Pantalla 2024-11-25 a la(s) 13 47 39](https://github.com/user-attachments/assets/d6d3b268-fd55-4f59-9c9a-021b5d485818)
 
 ![Captura de Pantalla 2024-11-19 a la(s) 16 30 55](https://github.com/user-attachments/assets/d6ea46f5-b6a0-42d3-bb3c-5987245be1de)
 
 ```scala
 val resultado2: Double = integracion((x: Double) => 3*Math.pow(x, 2) , 0, 2)
 ```
-
+```scala
+val resultado2: Double = 8.0
+```
 ![Captura de Pantalla 2024-11-19 a la(s) 16 31 47](https://github.com/user-attachments/assets/a46ab2a4-a5ad-4256-86d3-c5cbbf8c3ed2)
 
 ```scala
 val resultado3: Double = integracion((x: Double) => x + 2*Math.pow(x, 2) - Math.pow(x, 3) + 5*Math.pow(x, 4) , -1, 1)
 ```
-
+```scala
+val resultado3: Double = 4.666666666666667
+```
 ![Captura de Pantalla 2024-11-19 a la(s) 16 32 04](https://github.com/user-attachments/assets/2ab4e82d-ac3d-4161-ba20-1e5fa961d1fe)
 
 ```scala
 val resultado4: Double = integracion((x: Double) => (2*x + 1)/(Math.pow(x, 2) + x), 1, 2)
 ```
-
+```scala
+val resultado4: Double = 1.0999999999999999
+```
 ![Captura de Pantalla 2024-11-19 a la(s) 16 32 17](https://github.com/user-attachments/assets/2eb1fb1e-240b-489a-a332-be6ad92712f5)
 
 ```scala
 val resultado5: Double = integracion((x: Double) => Math.pow(2.71828, x), 0, 1)
 ```
-
+```scala
+val resultado5: Double = 1.7188604774611995
+```
 ![Captura de Pantalla 2024-11-19 a la(s) 16 32 34](https://github.com/user-attachments/assets/d9fdeb2a-c796-4841-a648-491b4e8bcc2d)
 
 ```scala
 val resultado6: Double = integracion((x: Double) => 1/Math.sqrt(x-1), 2, 3)
 ```
-
+```scala
+val resultado6: Double = 0.8288488508162422
+```
 ![Captura de Pantalla 2024-11-19 a la(s) 16 33 03](https://github.com/user-attachments/assets/2cd71c34-5398-4929-be5c-99ca3e09fcfd)
 
 ```scala
 val resultado7: Double = integracion((x: Double) => 1/(1+ Math.pow(x,2)), 0, 1)
 ```
-
+```scala
+val resultado7: Double = 0.7833333333333333
+```
 ***
 ### 3. Calcula el error que se presenta en cada aproximación. El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:
 
