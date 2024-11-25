@@ -58,7 +58,7 @@ Recibe una funcion y dos reales
 
 ![Captura de Pantalla 2024-11-19 a la(s) 16 32 17](https://github.com/user-attachments/assets/2eb1fb1e-240b-489a-a332-be6ad92712f5)
 
-![Captura de Pantalla 2024-11-21 a la(s) 21 22 22](https://github.com/user-attachments/assets/93342bfd-3a62-46d8-af18-cac53352297d)
+![Captura de Pantalla 2024-11-25 a la(s) 00 01 52](https://github.com/user-attachments/assets/f3de53d6-ab4a-44c6-875f-875f06bdc2b2)
 
 ![Captura de Pantalla 2024-11-19 a la(s) 16 32 34](https://github.com/user-attachments/assets/d9fdeb2a-c796-4841-a648-491b4e8bcc2d)
 
