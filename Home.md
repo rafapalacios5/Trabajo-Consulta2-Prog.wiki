@@ -9,7 +9,7 @@
 
 **Descripción:**
 
-Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese método estable lo siguiente:
+Uno de los métodos de integración numérica se denomina como Simpson 1/3 que se utiliza para aproximar una integral. Ese método estable lo siguiente:
 
 ![Captura de Pantalla 2024-11-19 a la(s) 15 44 23](https://github.com/user-attachments/assets/3a4fe501-e38e-4126-a454-9d15a26b53bb)
 
